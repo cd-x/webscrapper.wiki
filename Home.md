@@ -18,3 +18,4 @@ It does scrap all the essential part of product details available on [amazon](am
 * Image Url
 * Product Url
 
+Thanks @brentvollebregt
